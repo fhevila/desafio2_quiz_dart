@@ -33,3 +33,15 @@ String mensagemFinal(String nome, int acertos, int total) {
     return 'Não foi dessa vez, $nome. Que tal conhecer mais sobre São Luís?';
   }
 }
+// Pergunta se o jogador quer jogar novamente
+bool querJogarNovamente() {
+  while (true) {
+    stdout.write('\nQuer jogar de novo? (S/N): ');
+    String entrada = (stdin.readLineSync() ?? '').trim().toUpperCase();
+
+    if (entrada == 'S') return true;
+    if (entrada == 'N') return false;
+
+    print('Digite apenas S ou N.');
+  }
+}

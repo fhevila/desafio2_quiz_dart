@@ -34,4 +34,14 @@ List<Pergunta> listaDePerguntas = [
     ['Tacacá', 'Moqueca', 'Arroz de cuxá', 'Baião de dois'],
     'C',
   ),
+  Pergunta(
+    'Qual é a folha usada no arroz de cuxá, prato típico de São Luís?',
+    ['Vinagreira', 'Coentro', 'Salsa', 'Hortelã'],
+    'A',
+  ),
+  Pergunta(
+    'Qual é o nome do palácio que é sede do governo do Maranhão, em São Luís?',
+    ['Palácio dos Leões', 'Palácio do Planalto', 'Palácio da Alvorada', 'Palácio Imperial'],
+    'A',
+  )
 ];
