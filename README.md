@@ -4,7 +4,7 @@ Quiz de perguntas e respostas sobre São Luís do Maranhão, feito em Dart para 
 
 ## Integrante
 
-- Hévila Sousa de Freitas e Julyanna 
+- Hévila Sousa de Freitas e Julyanna Silva Cacau
 
 **Trilha:** Desenvolvimento Mobile
 
